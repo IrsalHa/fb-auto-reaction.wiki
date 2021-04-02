@@ -1,1 +1,1 @@
-Welcome to the fb-auto-reaction wiki!
+[Bot Auto Reaction FB](https://github.com/IrsalHa/fb-auto-reaction)
